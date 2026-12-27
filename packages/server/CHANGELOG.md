@@ -1,5 +1,14 @@
 # @modelcontextprotocol/server
 
+## 2.6.1
+
+### Patch Changes
+
+- [#3384](https://github.com/modelcontextprotocol/typescript-sdk/pull/3384) [`3e9a061`](https://github.com/modelcontextprotocol/typescript-sdk/commit/3e9a061d94d0948d330c6acfb9ea77918dc24256) Thanks [@mattzcarey](https://github.com/mattzcarey)! - Fix a memory leak in the default Ajv validator, seen when refreshing and calling tools, or calling `fromJsonSchema()` or `elicitInput()` per request. A self-contained schema without a root `$id` is now freed once it is no longer in use. An `$id` nested inside such a schema is no longer visible to other schemas.
+
+- Updated dependencies []:
+    - @modelcontextprotocol/core@2.6.1
+
 ## 2.6.0
 
 ### Minor Changes
